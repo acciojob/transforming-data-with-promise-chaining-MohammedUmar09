@@ -60,11 +60,11 @@ function startFunc(event){
 		output.innerHTML = `Result: ${data4}`;
 		return promise4(data4);
 	}).then((data4) => {
-		data5 = data4/2;
+		let data5 = data4/2;
 		output.innerHTML = `Result: ${data5}`;
 		return promise5(data5);
 	}).then((data5) => {
-		data6 = data5+10;
+		let data6 = data5+10;
 		output.innerHTML = `Final Result: ${data6}`;
 	});
 }
