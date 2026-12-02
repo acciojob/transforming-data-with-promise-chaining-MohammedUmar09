@@ -15,57 +15,53 @@ function startFunc(event){
 		});
 	}
 
-	let promise2 = (data2) => {
+	let promise2 = (data) => {
 		return new Promise((resolve, reject) => {
 			setTimeout(() => {
-				resolve(data2);
+				resolve(data*2);
 			}, 2000);
 		});
 	}
 
-	let promise3 = (data3) => {
+	let promise3 = (data) => {
 		return new Promise((resolve, reject) => {
 			setTimeout(() => {
-				resolve(data3);
+				resolve(data-3);
 			}, 1000);
 		});
 	}
 
-	let promise4 = (data4) => {
+	let promise4 = (data) => {
 		return new Promise((resolve, reject) => {
 			setTimeout(() => {
-				resolve(data4);
+				resolve(data/2);
 			}, 1000);
 		});
 	}
 
-	let promise5 = (data5) => {
+	let promise5 = (data) => {
 		return new Promise((resolve, reject) => {
 			setTimeout(() => {
-				resolve(data5);
+				resolve(data+10);
 			}, 1000);
 		});
 	}
 
 	
-	promise1(num).then((data) => {
+	promise1(data).then((data) => {
 		output.innerHTML = `Result: ${data}`;
 		return promise2(data);
-	}).then((data2) => { 
-		let data3 = data2 * 2;
-		output.innerHTML = `Result: ${data3}`;
-		return promise3(data3);
-	}).then((data3) => {
-		let data4 = data3 - 3;
-		output.innerHTML = `Result: ${data4}`;
-		return promise4(data4);
-	}).then((data4) => {
-		let data5 = data4/2;
-		output.innerHTML = `Result: ${data5}`;
-		return promise5(data5);
-	}).then((data5) => {
-		let data6 = data5+10;
-		output.innerHTML = `Final Result: ${data6}`;
+	}).then((data) => { 
+		output.innerHTML = `Result: ${data}`;
+		return promise3(data);
+	}).then((data) => {
+		output.innerHTML = `Result: ${data}`;
+		return promise4(data);
+	}).then((data) => {
+		output.innerHTML = `Result: ${data}`;
+		return promise5(data);
+	}).then((data) => {
+		output.innerHTML = `Final Result: ${data}`;
 	});
 }
 
